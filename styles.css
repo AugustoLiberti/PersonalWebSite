@@ -252,3 +252,14 @@ form button { margin-top: var(--space-3); }
 .hero .button:hover {
   background: #2F5540;
 }
+
+
+.servizi h2 {
+  font-family: 'Fraunces', serif;          /* lo stesso del titolo hero */
+  text-align: left;
+}
+
+.servizio {                  /* la classe di ciascun blocco */
+  border-top: 1px dashed red;   /* spessore, stile, colore */
+  padding-top: 80px;          /* aria tra linea e testo */
+}
