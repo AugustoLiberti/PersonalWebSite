@@ -283,3 +283,11 @@ form button { margin-top: var(--space-3); }
   font-family: 'Fraunces', serif;
   text-align: left;
 }
+
+.passi {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 24px;
+  padding-left: 0;              /* le liste hanno un rientro predefinito */
+  list-style-position: inside;  /* numero dentro il blocco */
+}
