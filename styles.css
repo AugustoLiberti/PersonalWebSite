@@ -279,7 +279,7 @@ form button { margin-top: var(--space-3); }
   list-style-position: inside;  /* numero dentro il blocco */
 }
 
-.servizi h2, passi h2 {
+.servizi h2, .passi h2 {
   grid-column: 1 / -1;   /* il titolo occupa tutta la riga */
 }
 
@@ -289,7 +289,9 @@ form button { margin-top: var(--space-3); }
 }
 
 .servizio h3,
-.servizi h2 {
+.servizi h2,
+.passi h3,
+.passi h2 {
   font-family: 'Fraunces', serif;
   text-align: left;
 }
