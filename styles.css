@@ -87,7 +87,6 @@ a:hover { color: var(--link-hover); }
 .dropdown:hover .dropdown-content {
   display: block;
 }
-}
 
 header.site-header, footer.site-footer {
   /*background: #FFF0D4;
