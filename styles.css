@@ -255,14 +255,7 @@ form button { margin-top: var(--space-3); }
 }
 
 
-.servizi h2,
-.passi h2 {
-  font-family: 'Fraunces', serif;          /* lo stesso del titolo hero */
-  text-align: left;
-}
-
-.servizi h2, 
-.passi h2 {
+.servizi h2 {
   grid-column: 1 / -1;   /* il titolo occupa tutta la riga */
 }
 
@@ -270,11 +263,6 @@ form button { margin-top: var(--space-3); }
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
   gap: 24px;
-}
-
-.servizio {                  /* la classe di ciascun blocco */
-  border-top: 1px solid red;   /* spessore, stile, colore */
-  padding-top: 16px;          /* aria tra linea e testo */
 }
 
 .passi {
@@ -297,6 +285,10 @@ form button { margin-top: var(--space-3); }
 .passi h2 {
   font-family: 'Fraunces', serif;
   text-align: left;
+}
+
+.passo h3 {
+  display: inline;   /* resta sulla stessa riga del numero */
 }
 
 
