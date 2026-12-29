@@ -291,4 +291,28 @@ form button { margin-top: var(--space-3); }
   display: inline;   /* resta sulla stessa riga del numero */
 }
 
+.home { padding-top: 0; }   /* il menu non è più fisso: niente spazio extra */
+
+.menu {
+  display: flex;
+  justify-content: space-between;  /* nome a sinistra, voci a destra */
+  align-items: center;             /* allineati in verticale */
+  flex-wrap: wrap;                 /* se non ci stanno, vanno a capo */
+  gap: 16px;
+  padding-block: 24px;             /* spazio sopra e sotto */
+}
+
+.voci {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+
+.menu a { color: #1F3A2B; }
+.logo { font-weight: 700; }
+
+.voci a[aria-current="page"] {
+  border-bottom: 3px solid #8A5A14;
+}
+
 
