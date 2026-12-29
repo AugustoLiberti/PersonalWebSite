@@ -255,7 +255,8 @@ form button { margin-top: var(--space-3); }
 }
 
 
-.servizi h2 {
+.servizi h2,
+.passi h2 {
   font-family: 'Fraunces', serif;          /* lo stesso del titolo hero */
   text-align: left;
 }
