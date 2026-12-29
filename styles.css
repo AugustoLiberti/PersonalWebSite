@@ -282,7 +282,7 @@ form button { margin-top: var(--space-3); }
 .servizio h3,
 .servizi h2,
 .passi h3,
-.passi h2 {
+.metodo h2 {
   font-family: 'Fraunces', serif;
   text-align: left;
 }
