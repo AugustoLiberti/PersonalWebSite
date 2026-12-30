@@ -284,6 +284,7 @@ form button { margin-top: var(--space-3); }
 .servizi h2,
 .progetto h2,
 .svago h2,
+.svago h3,
 .passi h3,
 .metodo h2 {
   font-family: 'Fraunces', serif;
