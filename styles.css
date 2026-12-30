@@ -255,7 +255,8 @@ form button { margin-top: var(--space-3); }
 }
 
 
-.servizi h2 {
+.servizi h2,
+.svaghi h1 {
   grid-column: 1 / -1;   /* il titolo occupa tutta la riga */
 }
 
