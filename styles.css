@@ -315,4 +315,15 @@ form button { margin-top: var(--space-3); }
   border-bottom: 3px solid #8A5A14;
 }
 
+.piede {
+  display: flex;                    /* i figli si mettono in riga */
+  justify-content: space-between;   /* spazio libero in mezzo */
+  align-items: center;              /* centrati in verticale */
+  flex-wrap: wrap;                  /* su schermi stretti vanno a capo */
+}
+
+.piede a {
+  color: #1F3A2B;
+}
+
 
