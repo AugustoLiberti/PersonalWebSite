@@ -282,6 +282,7 @@ form button { margin-top: var(--space-3); }
 .servizio h3,
 .servizi h2,
 .progetto h2,
+.svago h2,
 .passi h3,
 .metodo h2 {
   font-family: 'Fraunces', serif;
@@ -327,7 +328,8 @@ form button { margin-top: var(--space-3); }
   color: #1F3A2B;
 }
 
-.progetti {
+.progetti,
+.svaghi {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
   gap: 24px;

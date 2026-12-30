@@ -1,51 +1,57 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="it">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>About</title>
+  <title>Home</title>
   <link rel="stylesheet" href="styles.css?v=4" />
 </head>
-<body>
+<body class="home">
   <header class="site-header">
-    <nav class="container nav">
-        <a href="index.html">Home</a>
-	  <a href="Git.html">Code</a>
-	  <div class="dropdown">
-	  <a class="dropbtn">Projects</a>
-		 <div class="dropdown-content">
-				<a href="woodworking.html">Woodworking</a>
-				<a href="foraging.html">Foraging</a>
-				<a href="20lustri.html">20 Lustri</a>
-				<a href="open-lab.html">Open Lab</a>
-			</div>
-  </div>
-  <a href="learning.html">Learning</a>
-	<div class="dropdown">
-	  <a class="dropbtn">About</a>
-	  <div class="dropdown-content">
-		  <a href="about.html">Me</a>
-		  <a href="playlists.html">Playlists</a>
-		  <a href="books.html">Books</a>
-		  <a href="contact.html" aria-current="page">Contact</a>
-    </nav>
-  </header>
-
+  <nav class="container menu">
+    <a class="logo" href="index.html">Augusto Liberti</a>
+    <div class="voci">
+      <a href="index.html">Home</a>
+      <a href="progetti.html" >Progetti</a>
+      <a href="about.html" aria-current="page">Chi sono</a>
+      <a href="contact.html">Contatti</a>
+    </div>
+  </nav>
+</header>
   <main class="container">
-    <h2>About Me</h2>
-    <p>Stil trying to understand <br />
-		Loading ...
-	<progress id='movingbar' value="147" max="200"></progress>
-	</p>
+    <section class="hero presentazione">
+	<div>
+      <h1>Chi sono</h1>
+		<p> Still trying to figure out stuff </p>
+		<a class="button button--primary" href="...">Scarica il CV</a>
+	</div>
+	<img src="augusto.webp" alt="..." width="..." height="...">
+	</section>
 
-	<p> Meanwhile you can take a look at my 
-	<a href="files\CV Augusto Liberti.pdf" target="_blank">CV</a>
-    <p>
+<section class="svaghi">
+	<h1>Fuori dall'ufficio</h1>
+  <article class="svago">
+    <h2>Legno</h2>
+  </article>
+  <article class="svago">
+    <h2>20 Lustri</h2>
+  </article>
+  <article class="svago">
+    <h2>Libri</h2>
+  </article>
+</section>
 
   </main>
 
   <footer class="site-footer">
-    <div class="container">&copy; 2025 Augusto Liberti.</div>
+    <div class="container piede">
+		<p>2026 Augusto Liberti &copy;</p>
+	<div class="voci">
+    	<a href="https://github.com/AugustoLiberti">GitHub</a>
+    	<a href="https://linkedin.com/in/augustoliberti">LinkedIn</a>
+    </div>
+	</div>
   </footer>
 </body>
 </html>
+
